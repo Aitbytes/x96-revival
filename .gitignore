@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime logs (the curated evidence logs in docs/logs/ ARE tracked)
+# *.log
+
+# Firmware blobs: never commit proprietary vendor images/DLLs
+fw/
+*.img
+*.PARTITION
+*.PARTITION.sparse
+*.UBOOT
+*.USB
+*.dll
+*.bin
+*.fip
+
+# Editor
+*.swp
+.DS_Store
