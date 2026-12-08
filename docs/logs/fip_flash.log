@@ -1,0 +1,327 @@
+
+========== FINAL ASSAULT 2026-12-08 13:05:21 ==========
+13:05:21 FIP 753664 B, u16ck=0d73
+13:05:21 POWERCYCLE off 20s ...
+13:05:43 device up t+0.4s identify=02 04 00 00 00 01 00 00
+13:05:43 write FIP @ 0xd9000000
+13:05:44   bulk off=0 sent=0 ERR USBError(5, 'Input/Output Error') retry=1
+13:05:44   bulk off=0 sent=0 ERR USBError(5, 'Input/Output Error') retry=2
+13:05:44   bulk off=0 sent=0 ERR USBError(5, 'Input/Output Error') retry=3
+13:05:44   bulk off=0 sent=0 ERR USBError(5, 'Input/Output Error') retry=4
+13:05:49   clear_halt ERR USBError(None, 'Other error')
+13:05:49 piece incomplete off=0 sent=0/65536
+13:05:49 WRITE FAILED 0/753664
+
+===== ASSAULT2 2026-12-08 13:06:27 =====
+13:06:28 FIP 753664 B ck=0d73
+13:06:28 POWERCYCLE off 20s
+13:06:50 device t+0.48s ident=02 04 00 00 00 01 00 00
+13:06:50 ctrl 0x11 wValue=0x1000 num=184 size=753664 ck=0xd73
+13:06:50 bulk wrote 753664/753664 in 0.39s
+13:06:50 RUN @ 0xd9000000
+13:06:50   run -> ok
+13:06:50 wait re-enum (90s) ...
+13:06:50 REENUM t+0.0s ident=02 04 00 00 00 01 00 00
+13:06:51 REENUM t+0.3s ident=02 04 00 00 00 01 00 00
+13:06:51 REENUM t+0.6s ident=02 04 00 00 00 01 00 00
+13:06:51 REENUM t+0.9s ident=02 04 00 00 00 01 00 00
+13:06:51 REENUM t+1.2s ident=02 04 00 00 00 01 00 00
+13:06:52 REENUM t+1.5s ident=02 04 00 00 00 01 00 00
+13:06:52 REENUM t+1.8s ident=02 04 00 00 00 01 00 00
+13:06:52 REENUM t+2.1s ident=02 04 00 00 00 01 00 00
+13:06:53 REENUM t+2.4s ident=02 04 00 00 00 01 00 00
+13:06:53 REENUM t+2.7s ident=02 04 00 00 00 01 00 00
+13:06:53 REENUM t+3.0s ident=02 04 00 00 00 01 00 00
+13:06:54 REENUM t+3.3s ident=02 04 00 00 00 01 00 00
+13:08:21 RESULT ident=02 04 00 00 00 01 00 00
+
+===== ROMCHASE 2026-12-08 13:10:41 =====
+13:10:41 ROMCHASE start; toothpick attendu pendant le power-cycle
+13:10:42 not ROM (None) -> power-cycle #1
+13:10:48 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:10:48 not ROM (2-4-0-0) -> power-cycle #2
+13:10:53 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:10:53 not ROM (2-4-0-0) -> power-cycle #3
+13:10:57 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:10:57 not ROM (2-4-0-0) -> power-cycle #4
+13:11:02 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:11:02 not ROM (2-4-0-0) -> power-cycle #5
+13:11:07 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:11:07 not ROM (2-4-0-0) -> power-cycle #6
+13:11:11 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:11:11 not ROM (2-4-0-0) -> power-cycle #7
+13:11:16 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:11:16 not ROM (2-4-0-0) -> power-cycle #8
+13:11:21 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:11:21 not ROM (2-4-0-0) -> power-cycle #9
+13:11:25 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:11:25 not ROM (2-4-0-0) -> power-cycle #10
+13:11:30 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:11:30 not ROM (2-4-0-0) -> power-cycle #11
+
+===== ROMCHASE 2026-12-08 13:11:45 =====
+13:11:45 ROMCHASE start; toothpick attendu pendant le power-cycle
+
+===== ROMCHASE 2026-12-08 13:12:31 =====
+13:12:31 ROMCHASE start; toothpick attendu pendant le power-cycle
+13:12:32 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:12:32 not ROM (2-4-0-0) -> power-cycle #1
+13:12:36 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:12:36 not ROM (2-4-0-0) -> power-cycle #2
+13:12:40 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:12:40 not ROM (2-4-0-0) -> power-cycle #3
+13:12:46 not ROM (None) -> power-cycle #4
+13:12:51 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:12:51 not ROM (2-4-0-0) -> power-cycle #5
+13:12:55 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:12:55 not ROM (2-4-0-0) -> power-cycle #6
+13:12:59 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:12:59 not ROM (2-4-0-0) -> power-cycle #7
+
+===== ROMCHASE 2026-12-08 13:14:51 =====
+13:14:51 ROMCHASE start; toothpick attendu pendant le power-cycle
+13:14:54 not ROM (None) -> power-cycle #1
+13:14:59 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:14:59 not ROM (2-4-0-0) -> power-cycle #2
+13:15:03 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:15:03 not ROM (2-4-0-0) -> power-cycle #3
+13:15:08 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:15:08 not ROM (2-4-0-0) -> power-cycle #4
+13:15:13 not ROM (None) -> power-cycle #5
+13:15:19 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:15:19 not ROM (2-4-0-0) -> power-cycle #6
+13:15:23 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:15:23 not ROM (2-4-0-0) -> power-cycle #7
+13:15:27 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:15:27 not ROM (2-4-0-0) -> power-cycle #8
+13:15:31 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:15:31 not ROM (2-4-0-0) -> power-cycle #9
+13:15:35 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:15:35 not ROM (2-4-0-0) -> power-cycle #10
+13:15:39 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:15:39 not ROM (2-4-0-0) -> power-cycle #11
+13:15:45 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:15:45 not ROM (2-4-0-0) -> power-cycle #12
+13:15:49 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:15:49 not ROM (2-4-0-0) -> power-cycle #13
+13:15:53 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:15:53 not ROM (2-4-0-0) -> power-cycle #14
+13:15:57 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:15:57 not ROM (2-4-0-0) -> power-cycle #15
+13:16:01 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:16:01 not ROM (2-4-0-0) -> power-cycle #16
+13:16:05 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:16:05 not ROM (2-4-0-0) -> power-cycle #17
+13:16:10 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:16:10 not ROM (2-4-0-0) -> power-cycle #18
+13:16:14 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:16:14 not ROM (2-4-0-0) -> power-cycle #19
+13:16:18 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:16:18 not ROM (2-4-0-0) -> power-cycle #20
+13:16:22 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:16:22 not ROM (2-4-0-0) -> power-cycle #21
+13:16:26 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:16:26 not ROM (2-4-0-0) -> power-cycle #22
+13:16:31 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:16:31 not ROM (2-4-0-0) -> power-cycle #23
+13:16:36 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:16:36 not ROM (2-4-0-0) -> power-cycle #24
+13:16:40 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:16:40 not ROM (2-4-0-0) -> power-cycle #25
+13:16:44 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:16:44 not ROM (2-4-0-0) -> power-cycle #26
+13:16:48 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:16:48 not ROM (2-4-0-0) -> power-cycle #27
+13:16:52 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:16:52 not ROM (2-4-0-0) -> power-cycle #28
+13:16:57 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:16:57 not ROM (2-4-0-0) -> power-cycle #29
+13:17:01 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:17:01 not ROM (2-4-0-0) -> power-cycle #30
+13:17:05 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:17:05 not ROM (2-4-0-0) -> power-cycle #31
+13:17:09 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:17:09 not ROM (2-4-0-0) -> power-cycle #32
+13:17:13 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:17:13 not ROM (2-4-0-0) -> power-cycle #33
+13:17:17 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:17:17 not ROM (2-4-0-0) -> power-cycle #34
+13:17:22 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:17:22 not ROM (2-4-0-0) -> power-cycle #35
+13:17:27 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:17:27 not ROM (2-4-0-0) -> power-cycle #36
+13:17:31 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:17:31 not ROM (2-4-0-0) -> power-cycle #37
+13:17:35 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:17:35 not ROM (2-4-0-0) -> power-cycle #38
+13:17:39 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:17:39 not ROM (2-4-0-0) -> power-cycle #39
+13:17:44 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:17:44 not ROM (2-4-0-0) -> power-cycle #40
+13:17:48 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:17:48 not ROM (2-4-0-0) -> power-cycle #41
+13:17:53 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:17:53 not ROM (2-4-0-0) -> power-cycle #42
+13:17:57 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:17:57 not ROM (2-4-0-0) -> power-cycle #43
+13:18:01 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:18:01 not ROM (2-4-0-0) -> power-cycle #44
+13:18:06 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:18:06 not ROM (2-4-0-0) -> power-cycle #45
+13:18:10 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:18:10 not ROM (2-4-0-0) -> power-cycle #46
+13:18:14 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:18:14 not ROM (2-4-0-0) -> power-cycle #47
+13:18:19 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:18:19 not ROM (2-4-0-0) -> power-cycle #48
+13:18:23 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:18:23 not ROM (2-4-0-0) -> power-cycle #49
+13:18:27 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:18:27 not ROM (2-4-0-0) -> power-cycle #50
+13:18:32 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:18:32 not ROM (2-4-0-0) -> power-cycle #51
+13:18:36 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:18:36 not ROM (2-4-0-0) -> power-cycle #52
+13:18:40 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:18:40 not ROM (2-4-0-0) -> power-cycle #53
+13:18:48 device absent -> power-cycle #54
+13:18:56 device absent -> power-cycle #55
+13:19:03 device absent -> power-cycle #56
+13:19:11 device absent -> power-cycle #57
+13:19:18 device absent -> power-cycle #58
+13:19:26 device absent -> power-cycle #59
+13:19:33 device absent -> power-cycle #60
+13:19:40 device absent -> power-cycle #61
+13:19:48 device absent -> power-cycle #62
+13:19:53 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:19:53 not ROM (2-4-0-0) -> power-cycle #63
+13:19:57 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:19:57 not ROM (2-4-0-0) -> power-cycle #64
+13:20:01 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:20:01 not ROM (2-4-0-0) -> power-cycle #65
+13:20:05 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:20:05 not ROM (2-4-0-0) -> power-cycle #66
+13:20:09 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:20:09 not ROM (2-4-0-0) -> power-cycle #67
+13:20:14 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:20:14 not ROM (2-4-0-0) -> power-cycle #68
+13:20:18 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:20:18 not ROM (2-4-0-0) -> power-cycle #69
+13:20:22 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:20:22 not ROM (2-4-0-0) -> power-cycle #70
+13:20:26 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:20:26 not ROM (2-4-0-0) -> power-cycle #71
+13:20:30 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:20:30 not ROM (2-4-0-0) -> power-cycle #72
+13:20:34 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:20:34 not ROM (2-4-0-0) -> power-cycle #73
+13:20:39 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:20:39 not ROM (2-4-0-0) -> power-cycle #74
+13:20:43 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:20:43 not ROM (2-4-0-0) -> power-cycle #75
+13:20:47 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:20:47 not ROM (2-4-0-0) -> power-cycle #76
+13:20:51 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:20:51 not ROM (2-4-0-0) -> power-cycle #77
+13:20:55 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:20:55 not ROM (2-4-0-0) -> power-cycle #78
+13:21:00 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:21:00 not ROM (2-4-0-0) -> power-cycle #79
+13:21:04 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:21:04 not ROM (2-4-0-0) -> power-cycle #80
+13:21:08 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:21:08 not ROM (2-4-0-0) -> power-cycle #81
+13:21:12 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:21:12 not ROM (2-4-0-0) -> power-cycle #82
+13:21:16 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:21:16 not ROM (2-4-0-0) -> power-cycle #83
+13:21:20 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:21:20 not ROM (2-4-0-0) -> power-cycle #84
+13:21:25 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:21:25 not ROM (2-4-0-0) -> power-cycle #85
+13:21:29 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:21:29 not ROM (2-4-0-0) -> power-cycle #86
+13:21:33 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:21:33 not ROM (2-4-0-0) -> power-cycle #87
+13:21:37 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:21:37 not ROM (2-4-0-0) -> power-cycle #88
+13:21:41 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:21:41 not ROM (2-4-0-0) -> power-cycle #89
+13:21:45 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:21:45 not ROM (2-4-0-0) -> power-cycle #90
+13:21:50 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:21:50 not ROM (2-4-0-0) -> power-cycle #91
+13:21:54 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:21:54 not ROM (2-4-0-0) -> power-cycle #92
+13:21:58 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:21:58 not ROM (2-4-0-0) -> power-cycle #93
+13:22:02 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:22:02 not ROM (2-4-0-0) -> power-cycle #94
+13:22:06 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:22:06 not ROM (2-4-0-0) -> power-cycle #95
+13:22:11 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:22:11 not ROM (2-4-0-0) -> power-cycle #96
+13:22:15 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:22:15 not ROM (2-4-0-0) -> power-cycle #97
+13:22:19 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:22:19 not ROM (2-4-0-0) -> power-cycle #98
+13:22:23 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:22:23 not ROM (2-4-0-0) -> power-cycle #99
+13:22:28 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:22:28 not ROM (2-4-0-0) -> power-cycle #100
+13:22:32 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:22:32 not ROM (2-4-0-0) -> power-cycle #101
+13:22:36 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:22:36 not ROM (2-4-0-0) -> power-cycle #102
+13:22:40 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:22:40 not ROM (2-4-0-0) -> power-cycle #103
+13:22:44 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:22:44 not ROM (2-4-0-0) -> power-cycle #104
+13:22:48 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:22:48 not ROM (2-4-0-0) -> power-cycle #105
+13:22:53 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:22:53 not ROM (2-4-0-0) -> power-cycle #106
+13:22:57 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:22:57 not ROM (2-4-0-0) -> power-cycle #107
+13:23:01 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:23:01 not ROM (2-4-0-0) -> power-cycle #108
+13:23:05 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:23:05 not ROM (2-4-0-0) -> power-cycle #109
+13:23:10 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:23:10 not ROM (2-4-0-0) -> power-cycle #110
+13:23:14 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:23:14 not ROM (2-4-0-0) -> power-cycle #111
+13:23:18 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:23:18 not ROM (2-4-0-0) -> power-cycle #112
+13:23:22 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:23:22 not ROM (2-4-0-0) -> power-cycle #113
+13:23:26 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:23:26 not ROM (2-4-0-0) -> power-cycle #114
+13:23:30 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:23:30 not ROM (2-4-0-0) -> power-cycle #115
+13:23:35 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:23:35 not ROM (2-4-0-0) -> power-cycle #116
+13:23:39 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:23:39 not ROM (2-4-0-0) -> power-cycle #117
+13:23:43 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:23:43 not ROM (2-4-0-0) -> power-cycle #118
+13:23:47 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:23:47 not ROM (2-4-0-0) -> power-cycle #119
+13:23:51 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:23:51 not ROM (2-4-0-0) -> power-cycle #120
+13:23:56 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:23:56 not ROM (2-4-0-0) -> power-cycle #121
+13:24:00 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:24:00 not ROM (2-4-0-0) -> power-cycle #122
+13:24:04 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:24:04 not ROM (2-4-0-0) -> power-cycle #123
+13:24:08 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:24:08 not ROM (2-4-0-0) -> power-cycle #124
+13:24:12 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:24:12 not ROM (2-4-0-0) -> power-cycle #125
+13:24:16 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:24:16 not ROM (2-4-0-0) -> power-cycle #126
+13:24:21 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:24:21 not ROM (2-4-0-0) -> power-cycle #127
+13:24:25 seen identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+13:24:25 not ROM (2-4-0-0) -> power-cycle #128

@@ -1,0 +1,180 @@
+10:45:49 identify: 02 04 00 00 00 01 00 00
+10:45:49 large-mem FAILED: [Errno 16] Resource busy
+attempt 1 failed - usb_reset
+10:46:01 identify: 02 04 00 00 00 01 00 00
+10:46:01 large-mem FAILED: [Errno 16] Resource busy
+attempt 2 failed - usb_reset
+10:46:12 identify: 02 04 00 00 00 01 00 00
+10:46:12 large-mem FAILED: [Errno 16] Resource busy
+attempt 3 failed - usb_reset
+10:46:24 identify: 02 04 00 00 00 01 00 00
+10:46:24 large-mem FAILED: [Errno 16] Resource busy
+attempt 4 failed - usb_reset
+10:46:36 identify: 02 04 00 00 00 01 00 00
+10:46:36 large-mem FAILED: [Errno 16] Resource busy
+attempt 5 failed - usb_reset
+10:46:48 identify: 02 04 00 00 00 01 00 00
+10:46:48 large-mem FAILED: [Errno 16] Resource busy
+attempt 6 failed - usb_reset
+10:46:59 identify: 02 04 00 00 00 01 00 00
+10:46:59 large-mem FAILED: [Errno 16] Resource busy
+attempt 7 failed - usb_reset
+10:47:11 identify: 02 04 00 00 00 01 00 00
+10:47:11 large-mem FAILED: [Errno 16] Resource busy
+attempt 8 failed - usb_reset
+10:47:23 identify: 02 04 00 00 00 01 00 00
+10:47:23 large-mem FAILED: [Errno 16] Resource busy
+attempt 9 failed - usb_reset
+10:47:35 identify: 02 04 00 00 00 01 00 00
+10:47:35 large-mem FAILED: [Errno 16] Resource busy
+attempt 10 failed - usb_reset
+10:47:47 identify: 02 04 00 00 00 01 00 00
+10:47:47 large-mem FAILED: [Errno 16] Resource busy
+attempt 11 failed - usb_reset
+10:47:58 identify: 02 04 00 00 00 01 00 00
+10:47:58 large-mem FAILED: [Errno 16] Resource busy
+attempt 12 failed - usb_reset
+10:48:10 identify: 02 04 00 00 00 01 00 00
+10:48:10 large-mem FAILED: [Errno 16] Resource busy
+attempt 13 failed - usb_reset
+10:48:22 identify: 02 04 00 00 00 01 00 00
+10:48:22 large-mem FAILED: [Errno 16] Resource busy
+attempt 14 failed - usb_reset
+10:48:34 identify: 02 04 00 00 00 01 00 00
+10:48:34 large-mem FAILED: [Errno 16] Resource busy
+attempt 15 failed - usb_reset
+10:48:45 identify: 02 04 00 00 00 01 00 00
+10:48:45 large-mem FAILED: [Errno 16] Resource busy
+attempt 16 failed - usb_reset
+10:48:57 identify: 02 04 00 00 00 01 00 00
+10:48:57 large-mem FAILED: [Errno 16] Resource busy
+attempt 17 failed - usb_reset
+10:49:09 identify: 02 04 00 00 00 01 00 00
+10:49:09 large-mem FAILED: [Errno 16] Resource busy
+attempt 18 failed - usb_reset
+10:49:21 identify: 02 04 00 00 00 01 00 00
+10:49:21 large-mem FAILED: [Errno 16] Resource busy
+attempt 19 failed - usb_reset
+10:49:33 identify: 02 04 00 00 00 01 00 00
+10:49:33 large-mem FAILED: [Errno 16] Resource busy
+attempt 20 failed - usb_reset
+10:49:44 identify: 02 04 00 00 00 01 00 00
+10:49:44 large-mem FAILED: [Errno 16] Resource busy
+attempt 21 failed - usb_reset
+10:49:56 identify: 02 04 00 00 00 01 00 00
+10:49:56 large-mem FAILED: [Errno 16] Resource busy
+attempt 22 failed - usb_reset
+10:50:08 identify: 02 04 00 00 00 01 00 00
+10:50:08 large-mem FAILED: [Errno 16] Resource busy
+attempt 23 failed - usb_reset
+10:50:20 identify: 02 04 00 00 00 01 00 00
+10:50:20 large-mem FAILED: [Errno 16] Resource busy
+attempt 24 failed - usb_reset
+10:50:31 identify: 02 04 00 00 00 01 00 00
+10:50:31 large-mem FAILED: [Errno 16] Resource busy
+attempt 25 failed - usb_reset
+10:50:43 identify: 02 04 00 00 00 01 00 00
+10:50:43 large-mem FAILED: [Errno 16] Resource busy
+attempt 26 failed - usb_reset
+10:50:55 identify: 02 04 00 00 00 01 00 00
+10:50:55 large-mem FAILED: [Errno 16] Resource busy
+attempt 27 failed - usb_reset
+10:51:07 identify: 02 04 00 00 00 01 00 00
+10:51:07 large-mem FAILED: [Errno 16] Resource busy
+attempt 28 failed - usb_reset
+10:51:19 identify: 02 04 00 00 00 01 00 00
+10:51:19 large-mem FAILED: [Errno 16] Resource busy
+attempt 29 failed - usb_reset
+10:51:30 identify: 02 04 00 00 00 01 00 00
+10:51:30 large-mem FAILED: [Errno 16] Resource busy
+attempt 30 failed - usb_reset
+10:51:42 identify: 02 04 00 00 00 01 00 00
+10:51:42 large-mem FAILED: [Errno 16] Resource busy
+attempt 31 failed - usb_reset
+10:51:54 identify: 02 04 00 00 00 01 00 00
+10:51:54 large-mem FAILED: [Errno 16] Resource busy
+attempt 32 failed - usb_reset
+10:52:06 identify: 02 04 00 00 00 01 00 00
+10:52:06 large-mem FAILED: [Errno 16] Resource busy
+attempt 33 failed - usb_reset
+10:52:17 identify: 02 04 00 00 00 01 00 00
+10:52:17 large-mem FAILED: [Errno 16] Resource busy
+attempt 34 failed - usb_reset
+10:52:29 identify: 02 04 00 00 00 01 00 00
+10:52:29 large-mem FAILED: [Errno 16] Resource busy
+attempt 35 failed - usb_reset
+10:52:41 identify: 02 04 00 00 00 01 00 00
+10:52:41 large-mem FAILED: [Errno 16] Resource busy
+attempt 36 failed - usb_reset
+10:52:53 identify: 02 04 00 00 00 01 00 00
+10:52:53 large-mem FAILED: [Errno 16] Resource busy
+attempt 37 failed - usb_reset
+10:53:05 identify: 02 04 00 00 00 01 00 00
+10:53:05 large-mem FAILED: [Errno 16] Resource busy
+attempt 38 failed - usb_reset
+10:53:16 identify: 02 04 00 00 00 01 00 00
+10:53:16 large-mem FAILED: [Errno 16] Resource busy
+attempt 39 failed - usb_reset
+10:53:28 identify: 02 04 00 00 00 01 00 00
+10:53:28 large-mem FAILED: [Errno 16] Resource busy
+attempt 40 failed - usb_reset
+10:53:40 identify: 02 04 00 00 00 01 00 00
+10:53:40 large-mem FAILED: [Errno 16] Resource busy
+attempt 41 failed - usb_reset
+10:53:52 identify: 02 04 00 00 00 01 00 00
+10:53:52 large-mem FAILED: [Errno 16] Resource busy
+attempt 42 failed - usb_reset
+10:54:04 identify: 02 04 00 00 00 01 00 00
+10:54:04 large-mem FAILED: [Errno 16] Resource busy
+attempt 43 failed - usb_reset
+10:54:16 identify: 02 04 00 00 00 01 00 00
+10:54:16 large-mem FAILED: [Errno 16] Resource busy
+attempt 44 failed - usb_reset
+10:54:27 identify: 02 04 00 00 00 01 00 00
+10:54:27 large-mem FAILED: [Errno 16] Resource busy
+attempt 45 failed - usb_reset
+10:54:39 identify: 02 04 00 00 00 01 00 00
+10:54:39 large-mem FAILED: [Errno 16] Resource busy
+attempt 46 failed - usb_reset
+10:54:51 identify: 02 04 00 00 00 01 00 00
+10:54:51 large-mem FAILED: [Errno 16] Resource busy
+attempt 47 failed - usb_reset
+10:55:03 identify: 02 04 00 00 00 01 00 00
+10:55:03 large-mem FAILED: [Errno 16] Resource busy
+attempt 48 failed - usb_reset
+10:55:15 identify: 02 04 00 00 00 01 00 00
+10:55:15 large-mem FAILED: [Errno 16] Resource busy
+attempt 49 failed - usb_reset
+10:55:26 identify: 02 04 00 00 00 01 00 00
+10:55:26 large-mem FAILED: [Errno 16] Resource busy
+attempt 50 failed - usb_reset
+10:55:38 identify: 02 04 00 00 00 01 00 00
+10:55:38 large-mem FAILED: [Errno 16] Resource busy
+attempt 51 failed - usb_reset
+10:55:50 identify: 02 04 00 00 00 01 00 00
+10:55:50 large-mem FAILED: [Errno 16] Resource busy
+attempt 52 failed - usb_reset
+10:56:02 identify: 02 04 00 00 00 01 00 00
+10:56:02 large-mem FAILED: [Errno 16] Resource busy
+attempt 53 failed - usb_reset
+10:56:13 identify: 02 04 00 00 00 01 00 00
+10:56:13 large-mem FAILED: [Errno 16] Resource busy
+attempt 54 failed - usb_reset
+10:56:26 identify: 02 04 00 00 00 01 00 00
+10:56:26 large-mem FAILED: [Errno 16] Resource busy
+attempt 55 failed - usb_reset
+10:56:37 identify: 02 04 00 00 00 01 00 00
+10:56:37 large-mem FAILED: [Errno 16] Resource busy
+attempt 56 failed - usb_reset
+10:56:49 identify: 02 04 00 00 00 01 00 00
+10:56:49 large-mem FAILED: [Errno 16] Resource busy
+attempt 57 failed - usb_reset
+10:57:01 identify: 02 04 00 00 00 01 00 00
+10:57:01 large-mem FAILED: [Errno 16] Resource busy
+attempt 58 failed - usb_reset
+10:57:13 identify: 02 04 00 00 00 01 00 00
+10:57:13 large-mem FAILED: [Errno 16] Resource busy
+attempt 59 failed - usb_reset
+10:57:25 identify: 02 04 00 00 00 01 00 00
+10:57:25 large-mem FAILED: [Errno 16] Resource busy
+attempt 60 failed - usb_reset

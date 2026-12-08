@@ -1,0 +1,15 @@
+[12:21:27] ========== E4 FIP@d9010000->RUN d9010000 ==========
+[12:21:32]   start ident=02 04 00 00 00 01 00 00
+[12:21:32]   W FIP @0xd9010000 -> 753664
+[12:21:35]   RUN 0xd9010000 flags=0x10 -> ERR USBTimeoutError(110, 'Operation timed out')
+[12:21:37]   watch ident=02 04 00 00 00 01 00 00 (2-4-0-0)
+[12:21:45]   watch ident=None (None)
+[12:21:58]   final ident=2-4-0-0
+[12:21:58] === SEQ DONE ===
+[12:22:02] ========== E1 official: DDR->RUN,UBOOT@200c000->RUN 0xd9000000 ==========
+[12:22:07]   start ident=02 04 00 00 00 01 00 00
+[12:22:07]   W DDR @0xd9000000 -> 49152
+[12:22:07]   RUN 0xd9000000 flags=0x10 -> ok
+[12:22:11]   reenum -> 2-4-0-0
+[12:22:17]   W UB @0x200c000 ERR USBError(5, 'Input/Output Error')
+[12:22:17] === SEQ DONE ===

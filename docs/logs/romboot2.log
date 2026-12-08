@@ -1,0 +1,25 @@
+11:12:58 === romboot2 step=m1 ===
+11:12:59 identify: 0204000000010000
+11:12:59 [m1] write DDR 49152B @ 0xd9000000 (chunked 4096) ...
+11:12:59 [m1] wrote 49152/49152 bytes in 0.03s
+11:12:59 [m1] post-write identify: 0204000000010000
+11:12:59 === m1 DONE ===
+11:13:05 === romboot2 step=m2 ===
+11:13:06 identify: 0204000000010000
+11:13:06 [m1] write DDR 49152B @ 0xd9000000 (chunked 4096) ...
+11:13:06 [m1] wrote 49152/49152 bytes in 0.02s
+11:13:06 [m2] RUN 0xd9000000 ...
+11:13:06 [m2] run ctrl returned OK
+11:13:08   device present, identify=0204000000010000
+11:13:08 [m2] after RUN DDR: ident=0204000000010000
+11:13:08 === m2 DONE ===
+11:13:12 === romboot2 step=m3 ===
+11:13:13 identify: 0204000000010000
+11:13:13 [m1] write DDR 49152B @ 0xd9000000 (chunked 4096) ...
+11:13:13 [m1] wrote 49152/49152 bytes in 0.02s
+11:13:13 [m2] RUN 0xd9000000 ...
+11:13:13 [m2] run ctrl returned OK
+11:13:15   device present, identify=0204000000010000
+11:13:15 [m2] after RUN DDR: ident=0204000000010000
+11:13:15 [m3] write UBOOT 704512B @ 0x200c000 ...
+11:13:15 [m3] write UBOOT ERR USBError(16, 'Resource busy')

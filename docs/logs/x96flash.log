@@ -1,0 +1,8 @@
+11:22:37 no device / cannot identify
+11:28:18 === chase started (480 min) ===
+11:29:44 device seen, identify=02 04 00 00 00 01 00 00 (2-4-0-0)
+11:29:44 write DDR 49152B @ 0xd9000000
+11:29:44   wrote 49152/49152
+11:29:44 RUN DDR @ 0xd9000000
+11:29:47 write UBOOT 704512B @ 0x200c000
+11:35:34 identify: 02 04 00 00 00 01 00 00 (2-4-0-0)

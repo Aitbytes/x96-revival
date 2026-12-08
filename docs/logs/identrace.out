@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<workdir>/identrace.py", line 35, in <module>
+    d.usb_reset()
+  File "<workdir>/re2/aml_usb_tool.py", line 129, in usb_reset
+    self._open()
+  File "<workdir>/re2/aml_usb_tool.py", line 99, in _open
+    raise IOError("no Amlogic WorldCup device (1b8e:c003) found")
+OSError: no Amlogic WorldCup device (1b8e:c003) found
