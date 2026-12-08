@@ -1,0 +1,61 @@
+--- a/update.cpp
++++ b/update.cpp
+@@ -386,6 +386,25 @@
+ }
+ 
+ 
++
++/* ===== aml_usb_tool patch: IDENTIFY-first =====
++ * The SPL/u-boot worldcup on modern boxes (e.g. TX3 u-boot 2-4-0-0) does NOT
++ * answer TPL_CMD/TPL_STAT/BULK_CMD until an IDENTIFY_HOST (0x20) has been
++ * issued in the same session. Without it every tplcmd/bulkcmd/mread/mwrite
++ * fails with a control-transfer timeout ("rettemp=0"). */
++static void aml_ensure_identify (struct AmlUsbRomRW &rom) {
++  static int done = 0;
++  if (done || rom.device == NULL) return;
++  char id[8] = {};
++  struct AmlUsbRomRW romId = {rom.device, sizeof(id), id, NULL, 0};
++  if (AmlUsbIdentifyHost(&romId) == 0) {
++    aml_printf("aml_ensure_identify: version %d-%d-%d-%d\n",
++               id[0], id[1], id[2], id[3]);
++    done = 1;
++  }
++}
++/* ===== end patch ===== */
++
+ static int update_scan (
+     void **result, int print_devices, int dev_no, int *success,
+     char *scan_mass_storage) {
+@@ -460,6 +479,8 @@
+   FILE *stream = NULL;
+   int ret = 0;
+ 
++  aml_ensure_identify(rom);
++
+   do {
+     const char *readFile = argv[0];
+     stream = fopen(readFile, "rb");
+@@ -1107,6 +1128,7 @@
+ 
+ 
+ static int update_sub_cmd_tplcmd (struct AmlUsbRomRW &rom, const char *cmd) {
++  aml_ensure_identify(rom);
+   char buf[128] = {};
+   memcpy(buf, cmd,
+ #ifndef BUGFIX
+@@ -1138,6 +1160,7 @@
+ 
+ static int update_sub_cmd_mread (
+     struct AmlUsbRomRW &rom, int argc, const char **argv) {
++  aml_ensure_identify(rom);
+   if (argc <= 3) {
+     update_help();
+     return 964;
+@@ -1513,6 +1536,7 @@
+   }
+ 
+   if (strcmp(cmd, "bulkcmd") == 0) {
++    aml_ensure_identify(rom);
+     char buf[128] = {};
+     memcpy(buf, argv[argc - 1],
+ #ifndef BUGFIX
